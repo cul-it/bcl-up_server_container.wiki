@@ -23,3 +23,5 @@ environment:
   - AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
   - AWS_DEFAULT_REGION=us-east-1
 ```
+
+<strong>DON'T PUSH UPDATE TO docker-compose-prod.yml WITH AWS CREDENTIALS!</strong>
