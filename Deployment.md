@@ -6,5 +6,5 @@ To deploy to integration, select **origin/dev** for GIT_BRANCH and **Integration
 To deploy to production, select **origin/main** for GIT_BRANCH and **Production** for DEPLOY_ENVIRONMENT.\
 
 When you click the **Build** button, it will start building the image, push to appropriate ECR repository and deploy ECS cluster.\
-The integration server is at https://bcl-up-int.library.cornell.edu.\
+The integration server is at https://bcl-up-int.library.cornell.edu. \
 The production server is at https://lookup.ld4l.org.
