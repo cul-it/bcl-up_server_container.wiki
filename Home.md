@@ -6,7 +6,7 @@ This app can be installed using Docker to serve as a Questioning Authority (QA) 
 
 ### Deploying
 
-* [[Deploying images to ECR]]
+* [[Deployment]]
 
 ### Usage
 
